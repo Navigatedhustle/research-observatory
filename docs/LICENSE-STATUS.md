@@ -1,7 +1,7 @@
-# Ownership and distribution status
+# Source and component licenses
 
-No application source license is granted by this publication. The owner has authorized private storage; any open-source licensing choice remains a separate decision.
+The original application source in this revision is licensed under the [Apache License, Version 2.0](../LICENSE). Separate notices continue to govern third party code, models, data, fonts and media.
 
 Unknown video/image/demo printable assets are excluded. YOLO model acquisition/build has unresolved distribution terms and is not part of this repository.
 
-First-party ownership was explicitly confirmed by the owner for all discovered projects on 2026-10-10. This does not waive third-party licenses or HP trademarks. Branding is a demonstration context, not an assertion that this is a released HP product. Public visibility is not yet authorized.
+References to HP products describe the demonstration environment. This license does not grant rights to HP trademarks or imply endorsement.

@@ -6,4 +6,4 @@ Install Gitleaks from its official release, then run `bash scripts/install-hooks
 
 For an update, inspect the original runtime changes; copy only approved source into this publication repository. Do not sync `.git`, models, environments, live data or hidden authentication folders. Review `git diff`, stage explicit source paths, run appropriate tests, run the security check, commit, and push normally. Never force-push, mirror-push or import original history. Verify destination owner, recorded approved visibility and exact commit before each push. Use `bash scripts/push-reviewed.sh`; the destination guard permits PUBLIC only when explicit owner approval is recorded as true in `.publication.json`. If a credential is ever exposed, rotate/revoke the affected credential before relying on file removal.
 
-The owner explicitly confirmed first-party ownership and approved public visibility for this sanitized source repository on 2026-10-10. Existing third-party notices are retained; no new open-source license is automatically granted.
+See [LICENSE](LICENSE) for the original source terms. Keep separate notices with third party materials.
